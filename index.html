@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>网盘入口</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{min-height:100vh;background:#e8f4ff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;}
+        .disk-box{width:100%;max-width:500px;margin:15px 0;background:#fff;border-radius:24px;padding:30px;text-align:center;box-shadow:0 4px 16px rgba(135,206,250,0.2);}
+        .disk-img, .icon-fallback{display:block;margin:0 auto 20px auto;width:80px;height:80px;border-radius:16px;object-fit:cover;}
+        .icon-fallback{display:none;align-items:center;justify-content:center;background:#f0f8ff;font-size:32px;color:#4da6ff;}
+        .disk-title{font-size:24px;margin-bottom:25px;font-weight:600;color:#333;text-align:center;}
+        .disk-btn{display:block;margin:0 auto;padding:14px 40px;background:#b3d9ff;color:#fff;border:none;border-radius:30px;font-size:18px;cursor:pointer;transition:all 0.3s;text-decoration:none;}
+        .disk-btn:hover{background:#99ccff;transform:scale(1.03);}
+        a{text-decoration:none;}
+    </style>
+</head>
+<body>
+    <div class="disk-box">
+        <img src="UC浏览器_icon.png" class="disk-img" alt="UC网盘图标" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <div class="icon-fallback">UC</div>
+        <h2 class="disk-title">UC网盘</h2>
+        <a href="https://drive.uc.cn/s/e40a56b3bf1c4?public=1" target="_blank"><button class="disk-btn">立即保存</button></a>
+    </div>
+    <div class="disk-box">
+        <img src="百度网盘_icon.png" class="disk-img" alt="百度网盘图标" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <div class="icon-fallback">度</div>
+        <h2 class="disk-title">百度网盘</h2>
+        <a href="https://pan.baidu.com/s/1rFdg8tn-uzgdkaX7AWxm1g?pwd=7a42" target="_blank"><button class="disk-btn">立即获取</button></a>
+    </div>
+</body>
+</html>
